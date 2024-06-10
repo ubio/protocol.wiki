@@ -1,0 +1,1 @@
+Use [[Another one]].
